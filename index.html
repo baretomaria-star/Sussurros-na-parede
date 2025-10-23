@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sussurros na Parede</title>
+</head>
+
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <h2>SUSSURROS NA PAREDE</h2>
+            <img src="img/cenario-passo0.jpg" alt="">
+            <p>Em uma noite silenciosa, um(a) jovem começa a ouvir sussurros vindos de uma das paredes da casa. Fracos
+                no início, mas cada vez mais claros.</p>
+            <button class="btn-proximo" data-proximo="1">Próximo</button>
+        </div>
+
+        <div class="passo" id="passo-1">
+            <p>Os sussurros se tornam mais constantes. Parecem murmurar nomes e palavras que você não entende.</p>
+            <p>O que você faz?</p>
+            <button class="btn-proximo" data-proximo="2">Aproximar-se da parede e escutar melhor</button>
+            <button class="btn-proximo" data-proximo="8">Ignorar e tentar dormir</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <p>Ao encostar o ouvido na parede, as vozes se tornam mais nítidas. Elas mencionam algo sobre “a verdade
+                enterrada” e “um quarto esquecido”.</p>
+            <button class="btn-proximo" data-proximo="3">Investigar o quarto mencionado</button>
+            <button class="btn-proximo" data-proximo="5">Anotar as palavras e tentar entender o significado
+                depois</button>
+        </div>
+
+        <div class="passo" id="passo-3">
+            <p>Você vasculha a casa e encontra uma porta antiga, escondida atrás de uma estante. A fechadura está
+                enferrujada, mas parece possível forçá-la.</p>
+            <p>O que fazer?</p>
+            <button class="btn-proximo" data-proximo="4">Forçar a porta e entrar</button>
+            <button class="btn-proximo" data-proximo="5">Esperar até o amanhecer para ver melhor</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <p>Ao abrir a porta, o ar frio e o cheiro de mofo tomam conta do ambiente. Dentro, você encontra fotos
+                antigas e um diário coberto de poeira.</p>
+            <p>O diário menciona um segredo que a antiga moradora tentou esconder nas paredes...</p>
+            <button class="btn-proximo" data-proximo="5">Continuar lendo o diário</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>Conforme lê as páginas, você descobre que os sussurros vêm de lembranças presas — vozes que nunca foram
+                ouvidas, histórias que ficaram dentro das paredes.</p>
+            <p>Você sente que algo ou alguém está tentando se comunicar.</p>
+            <button class="btn-proximo" data-proximo="6">Responder em voz alta</button>
+            <button class="btn-proximo" data-proximo="7">Fingir que nada está acontecendo</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>Você fala com as vozes, pedindo que expliquem o que aconteceu. Por um instante, tudo fica em silêncio...
+                até que uma frase ecoa claramente:</p>
+            <p>“Agora você sabe.”</p>
+            <button class="btn-proximo" data-proximo="7">Tentar entender o que isso significa</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <p>As vozes cessam. O ambiente fica calmo, mas o ar parece mais pesado. Ao olhar para a parede, há uma
+                pequena rachadura — e algo brilha lá dentro.</p>
+            <button class="btn-proximo" data-proximo="9">Final</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <p>Você tenta dormir, mas os sussurros continuam, cada vez mais altos. Eles dizem seu nome.</p>
+            <p>Assustado(a), você decide levantar e descobrir o que está acontecendo.</p>
+            <button class="btn-proximo" data-proximo="2">Investigar os sons</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <img src="img/cenario-passo9.jpg" alt="">
+            <p>No dia seguinte, a rachadura desaparece. Mas toda vez que o silêncio toma conta da casa, você ainda acha
+                que ouve um leve sussurro — chamando seu nome.</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
